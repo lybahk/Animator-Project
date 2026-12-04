@@ -1,0 +1,25 @@
+Describe your extension(s) here before implementing them. (used agent to write this)
+
+Extension: Curves, Color, Glow, Symmetry, and Click to Grow
+
+1. New shapes: Circle(center, radius), Arc(center, radius, from, to),
+   Polygon(points), and Curve(start, control1, control2, end), a Bezier curve.
+   They animate with the same pen reveal as lines.
+
+2. Colors and fills: Colored(shape, color) sets a shape's outline color and
+   Filled(shape, color) paints its inside as the pen draws it. Colors are
+   Rgb(r, g, b) or Hsl(h, s, l).
+
+3. Trig built-ins: sin(deg) and cos(deg) (scaled by 1000, since the language
+   only has integers) and sqrt(n), for placing shapes on circles.
+
+4. Glow and Neon: Glow(shape, color, blur) adds a neon glow. The Neon button
+   turns the background dark and makes every shape glow.
+
+5. Symmetry: Mirror(shape) adds a reflection, and Kaleido(shape, n) repeats a
+   shape n times around the center, making snowflakes and mandalas.
+
+6. Click to grow: with the Grow button on, clicking a shape adds a turned,
+   smaller, recolored copy that draws itself in. Repeated clicks build
+   starbursts and nested rings.
+
